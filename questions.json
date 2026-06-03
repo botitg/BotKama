@@ -1,0 +1,1182 @@
+[
+  {
+    "question": "Which of these is studied in phonetics?",
+    "options": {
+      "A": "Spelling",
+      "B": "Speech sounds",
+      "C": "Grammar",
+      "D": "Vocabulary"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which vowel is closest to the 'open' position?",
+    "options": {
+      "A": "/ʌ/",
+      "B": "/ɪ/",
+      "C": "/ʊ/",
+      "D": "/iː/"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "The vowel /ʊ/ is:",
+    "options": {
+      "A": "Close",
+      "B": "Near-close",
+      "C": "Mid",
+      "D": "Open"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which vowel is a back vowel?",
+    "options": {
+      "A": "/e/",
+      "B": "/ɪ/",
+      "C": "/ɔː/",
+      "D": "/æ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following is a rounded vowel?",
+    "options": {
+      "A": "/iː/",
+      "B": "/æ/",
+      "C": "/uː/",
+      "D": "/e/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which sequence is correctly ordered from mid to open?",
+    "options": {
+      "A": "/e/ → /æ/ → /ɑː/",
+      "B": "/ɑː/ → /æ/ → /e/",
+      "C": "/ɪ/ → /e/ → /iː/",
+      "D": "/uː/ → /ʊ/ → /ɔː/"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "The vowel /ɑː/ is classified as:",
+    "options": {
+      "A": "Close",
+      "B": "Mid",
+      "C": "Open",
+      "D": "Near-close"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which vowel is NOT a high (close) vowel?",
+    "options": {
+      "A": "/iː/",
+      "B": "/uː/",
+      "C": "/ɪ/",
+      "D": "/æ/"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "The difference between /ʊ/ and /uː/ is mainly:",
+    "options": {
+      "A": "Backness",
+      "B": "Tongue height",
+      "C": "Rounding only",
+      "D": "No difference"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "The vowel /iː/ is classified as:",
+    "options": {
+      "A": "Back",
+      "B": "Central",
+      "C": "Front",
+      "D": "Near-back"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "The vowel /ʌ/ belongs to which category?",
+    "options": {
+      "A": "Front",
+      "B": "Central",
+      "C": "Back",
+      "D": "Near-front"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "The vowel /ə/ is:",
+    "options": {
+      "A": "Front",
+      "B": "Central",
+      "C": "Back",
+      "D": "Near-front"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which vowel is the most front?",
+    "options": {
+      "A": "/uː/",
+      "B": "/ɔː/",
+      "C": "/iː/",
+      "D": "/ʊ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "The vowel /ʊ/ is classified as:",
+    "options": {
+      "A": "Front",
+      "B": "Central",
+      "C": "Near-back",
+      "D": "Near-front"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which pair differs mainly in tongue position?",
+    "options": {
+      "A": "/iː/ – /ɪ/",
+      "B": "/e/ – /æ/",
+      "C": "/iː/ – /uː/",
+      "D": "/ʊ/ – /uː/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "The vowel /ɜː/ is:",
+    "options": {
+      "A": "Front",
+      "B": "Central",
+      "C": "Back",
+      "D": "Near-front"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which vowel is NOT a front vowel?",
+    "options": {
+      "A": "/iː/",
+      "B": "/e/",
+      "C": "/æ/",
+      "D": "/uː/"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "Arrange from front to back. Which is correct?",
+    "options": {
+      "A": "/uː/ → /ə/ → /iː/",
+      "B": "/iː/ → /ə/ → /uː/",
+      "C": "/ə/ → /iː/ → /uː/",
+      "D": "/iː/ → /uː/ → /ə/"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "The vowel /æ/ is classified as:",
+    "options": {
+      "A": "Front",
+      "B": "Central",
+      "C": "Back",
+      "D": "Near-back"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which vowel is central?",
+    "options": {
+      "A": "/ɪ/",
+      "B": "/æ/",
+      "C": "/ə/",
+      "D": "/ɔː/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "The difference between /æ/ and /ɑː/ is mainly:",
+    "options": {
+      "A": "Tongue position",
+      "B": "Rounding",
+      "C": "Length only",
+      "D": "Stress"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which vowel is closest to the back position?",
+    "options": {
+      "A": "/ɪ/",
+      "B": "/e/",
+      "C": "/ʊ/",
+      "D": "/æ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "The vowel /uː/ is:",
+    "options": {
+      "A": "Front",
+      "B": "Central",
+      "C": "Back",
+      "D": "Near-front"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following is a rounded vowel?",
+    "options": {
+      "A": "/iː/",
+      "B": "/æ/",
+      "C": "/uː/",
+      "D": "/e/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which vowel is unrounded?",
+    "options": {
+      "A": "/ɔː/",
+      "B": "/ʊ/",
+      "C": "/ɒ/",
+      "D": "/ɪ/"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "Lip rounding means:",
+    "options": {
+      "A": "The tongue touches the teeth",
+      "B": "The lips form a circular shape",
+      "C": "The vocal cords stop vibrating",
+      "D": "Airflow is blocked completely"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which pair contains only rounded vowels?",
+    "options": {
+      "A": "/iː/ – /ɪ/",
+      "B": "/uː/ – /ɔː/",
+      "C": "/e/ – /æ/",
+      "D": "/ɪ/ – /e/"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which word contains a rounded vowel?",
+    "options": {
+      "A": "see",
+      "B": "cat",
+      "C": "book",
+      "D": "bed"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which vowel is NOT rounded?",
+    "options": {
+      "A": "/uː/",
+      "B": "/ʊ/",
+      "C": "/ɔː/",
+      "D": "/æ/"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "Which statement is correct?",
+    "options": {
+      "A": "All vowels are rounded",
+      "B": "All front vowels are rounded",
+      "C": "Most back vowels are rounded",
+      "D": "Rounded vowels do not exist in English"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which pair contrasts unrounded and rounded vowels?",
+    "options": {
+      "A": "/iː/ – /ɪ/",
+      "B": "/uː/ – /ʊ/",
+      "C": "/iː/ – /uː/",
+      "D": "/e/ – /æ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which word contains an unrounded vowel?",
+    "options": {
+      "A": "food",
+      "B": "thought",
+      "C": "sit",
+      "D": "put"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "What happens when lips are rounded?",
+    "options": {
+      "A": "The sound becomes nasal",
+      "B": "The sound quality changes due to lip shape",
+      "C": "The vowel becomes voiceless",
+      "D": "The tongue stops moving"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which vowel is a front vowel?",
+    "options": {
+      "A": "/uː/",
+      "B": "/ɒ/",
+      "C": "/iː/",
+      "D": "/ɔː/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which vowel is a central vowel?",
+    "options": {
+      "A": "/æ/",
+      "B": "/ʌ/",
+      "C": "/iː/",
+      "D": "/uː/"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which vowel is a back vowel?",
+    "options": {
+      "A": "/e/",
+      "B": "/ɪ/",
+      "C": "/uː/",
+      "D": "/æ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following is a close (high) vowel?",
+    "options": {
+      "A": "/æ/",
+      "B": "/ɑː/",
+      "C": "/ɪ/",
+      "D": "/ʌ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which vowel is an open (low) vowel?",
+    "options": {
+      "A": "/iː/",
+      "B": "/e/",
+      "C": "/æ/",
+      "D": "/ɪ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which vowel is rounded?",
+    "options": {
+      "A": "/iː/",
+      "B": "/e/",
+      "C": "/ʊ/",
+      "D": "/æ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which vowel is unrounded?",
+    "options": {
+      "A": "/uː/",
+      "B": "/ɔː/",
+      "C": "/ɒ/",
+      "D": "/ʌ/"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "Which is a long vowel?",
+    "options": {
+      "A": "/ɪ/",
+      "B": "/e/",
+      "C": "/uː/",
+      "D": "/æ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which is a diphthong?",
+    "options": {
+      "A": "/iː/",
+      "B": "/e/",
+      "C": "/aɪ/",
+      "D": "/æ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which description is correct for /uː/?",
+    "options": {
+      "A": "Front, open, unrounded",
+      "B": "Back, close, rounded",
+      "C": "Central, mid, unrounded",
+      "D": "Front, close, unrounded"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which classification is based on the vertical position of the tongue?",
+    "options": {
+      "A": "Lip position",
+      "B": "Tongue height",
+      "C": "Vowel length",
+      "D": "Tenseness"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following is a close (high) vowel?",
+    "options": {
+      "A": "/æ/",
+      "B": "/ɑː/",
+      "C": "/iː/",
+      "D": "/ʌ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which vowel is classified as a front vowel?",
+    "options": {
+      "A": "/uː/",
+      "B": "/ɔː/",
+      "C": "/iː/",
+      "D": "/ɑː/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following vowels is rounded?",
+    "options": {
+      "A": "/iː/",
+      "B": "/e/",
+      "C": "/æ/",
+      "D": "/uː/"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "Which of the following is a short vowel?",
+    "options": {
+      "A": "/iː/",
+      "B": "/ɑː/",
+      "C": "/ɪ/",
+      "D": "/uː/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "What is the main feature of tense vowels?",
+    "options": {
+      "A": "Short duration",
+      "B": "Less muscular effort",
+      "C": "Greater muscular tension",
+      "D": "Lip rounding only"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which type of vowel involves a glide from one sound to another?",
+    "options": {
+      "A": "Monophthong",
+      "B": "Diphthong",
+      "C": "Triphthong",
+      "D": "Consonant"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following is a central vowel?",
+    "options": {
+      "A": "/iː/",
+      "B": "/ə/",
+      "C": "/uː/",
+      "D": "/æ/"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which vowel is open (low)?",
+    "options": {
+      "A": "/iː/",
+      "B": "/e/",
+      "C": "/æ/",
+      "D": "/uː/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which classification deals with duration of vowel sounds?",
+    "options": {
+      "A": "Lip position",
+      "B": "Tenseness",
+      "C": "Length",
+      "D": "Stability"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "A monophthong is:",
+    "options": {
+      "A": "Two vowel sounds",
+      "B": "A consonant sound",
+      "C": "A single, stable vowel sound",
+      "D": "A stressed syllable"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following is a monophthong?",
+    "options": {
+      "A": "/aɪ/",
+      "B": "/eɪ/",
+      "C": "/ɪ/",
+      "D": "/ɔɪ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which word contains a monophthong?",
+    "options": {
+      "A": "day",
+      "B": "boy",
+      "C": "cat",
+      "D": "time"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which of these is a long monophthong?",
+    "options": {
+      "A": "/e/",
+      "B": "/ɪ/",
+      "C": "/iː/",
+      "D": "/ʌ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which vowel is front?",
+    "options": {
+      "A": "/uː/",
+      "B": "/ɔː/",
+      "C": "/iː/",
+      "D": "/ɑː/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Identify the odd one out:",
+    "options": {
+      "A": "/iː/",
+      "B": "/ɪ/",
+      "C": "/eɪ/",
+      "D": "/æ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which set contains only short monophthongs?",
+    "options": {
+      "A": "/ɪ/, /e/, /æ/",
+      "B": "/iː/, /ɑː/, /uː/",
+      "C": "/eɪ/, /aɪ/, /ɔɪ/",
+      "D": "/uː/, /ʊ/, /ɔː/"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "A diphthong is:",
+    "options": {
+      "A": "A pure vowel",
+      "B": "Two syllables",
+      "C": "A gliding vowel sound",
+      "D": "A consonant cluster"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which is a diphthong?",
+    "options": {
+      "A": "/iː/",
+      "B": "/æ/",
+      "C": "/aɪ/",
+      "D": "/ʌ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which word contains a diphthong?",
+    "options": {
+      "A": "cat",
+      "B": "bed",
+      "C": "time",
+      "D": "cup"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Identify the odd one out:",
+    "options": {
+      "A": "/eɪ/",
+      "B": "/aɪ/",
+      "C": "/ɔː/",
+      "D": "/əʊ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "A diphthongoid is:",
+    "options": {
+      "A": "A pure vowel with no change",
+      "B": "A vowel with a strong glide",
+      "C": "A vowel with a slight, weak glide",
+      "D": "A consonant cluster"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following is a diphthongoid?",
+    "options": {
+      "A": "/aɪ/",
+      "B": "/iː/",
+      "C": "/ɔɪ/",
+      "D": "/eɪ/"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "The glide in a diphthongoid is:",
+    "options": {
+      "A": "Strong and clear",
+      "B": "Absent",
+      "C": "Slight and weak",
+      "D": "Identical to diphthongs"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which pair contains diphthongoids?",
+    "options": {
+      "A": "/iː, uː/",
+      "B": "/aɪ, eɪ/",
+      "C": "/ɔɪ, aʊ/",
+      "D": "/e, æ/"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Diphthongoids are closer to:",
+    "options": {
+      "A": "Consonants",
+      "B": "Diphthongs",
+      "C": "Monophthongs",
+      "D": "Syllables"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which vowel is neutral?",
+    "options": {
+      "A": "/ə/",
+      "B": "/ɔː/",
+      "C": "/ʊ/",
+      "D": "/iː/"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which group contains only unrounded vowels?",
+    "options": {
+      "A": "/iː, e, æ/",
+      "B": "/uː, ʊ, ɔː/",
+      "C": "/ə, uː, ɒ/",
+      "D": "/ɔː, ɒ, ʊ/"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Consonants are produced with:",
+    "options": {
+      "A": "Completely open airflow",
+      "B": "No airflow",
+      "C": "Obstruction or narrowing of airflow",
+      "D": "Only nasal airflow"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which pair is voiceless?",
+    "options": {
+      "A": "/b, d/",
+      "B": "/z, v/",
+      "C": "/p, t/",
+      "D": "/g, d/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which is a bilabial consonant?",
+    "options": {
+      "A": "/t/",
+      "B": "/k/",
+      "C": "/p/",
+      "D": "/s/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which sound is nasal?",
+    "options": {
+      "A": "/b/",
+      "B": "/m/",
+      "C": "/s/",
+      "D": "/f/"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which is a fricative?",
+    "options": {
+      "A": "/p/",
+      "B": "/t/",
+      "C": "/s/",
+      "D": "/k/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which consonant is voiceless?",
+    "options": {
+      "A": "/b/",
+      "B": "/d/",
+      "C": "/p/",
+      "D": "/g/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which is a bilabial plosive?",
+    "options": {
+      "A": "/t/",
+      "B": "/p/",
+      "C": "/k/",
+      "D": "/s/"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which sound is a fricative?",
+    "options": {
+      "A": "/b/",
+      "B": "/t/",
+      "C": "/s/",
+      "D": "/k/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which is a nasal consonant?",
+    "options": {
+      "A": "/f/",
+      "B": "/m/",
+      "C": "/ʃ/",
+      "D": "/t/"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which sound is voiced?",
+    "options": {
+      "A": "/s/",
+      "B": "/f/",
+      "C": "/z/",
+      "D": "/θ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which is a velar consonant?",
+    "options": {
+      "A": "/t/",
+      "B": "/f/",
+      "C": "/k/",
+      "D": "/θ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which is an affricate?",
+    "options": {
+      "A": "/ʃ/",
+      "B": "/tʃ/",
+      "C": "/s/",
+      "D": "/f/"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which is a labiodental sound?",
+    "options": {
+      "A": "/p/",
+      "B": "/m/",
+      "C": "/f/",
+      "D": "/k/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which is an approximant?",
+    "options": {
+      "A": "/z/",
+      "B": "/l/",
+      "C": "/t/",
+      "D": "/p/"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which is a glottal sound?",
+    "options": {
+      "A": "/h/",
+      "B": "/k/",
+      "C": "/g/",
+      "D": "/ʃ/"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following is a unrounded vowel?",
+    "options": {
+      "A": "/ɔː/",
+      "B": "/ɔɪ/",
+      "C": "/ɒ/",
+      "D": "/e/"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "The vowel /ʊə/ is classified as:",
+    "options": {
+      "A": "Front",
+      "B": "Near-front",
+      "C": "Central",
+      "D": "Back"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which is a a bilabial consonant?",
+    "options": {
+      "A": "/m/",
+      "B": "/n/",
+      "C": "/ʃ/",
+      "D": "/θ/"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which is a an affricate?",
+    "options": {
+      "A": "/ʃ/",
+      "B": "/v/",
+      "C": "/tʃ/",
+      "D": "/ð/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which is a a nasal consonant?",
+    "options": {
+      "A": "/n/",
+      "B": "/k/",
+      "C": "/v/",
+      "D": "/m/"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which is a a labiodental sound?",
+    "options": {
+      "A": "/m/",
+      "B": "/h/",
+      "C": "/s/",
+      "D": "/f/"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "Which of the following is a long vowel?",
+    "options": {
+      "A": "/ɑː/",
+      "B": "/uː/",
+      "C": "/aʊ/",
+      "D": "/æ/"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which is a an approximant?",
+    "options": {
+      "A": "/m/",
+      "B": "/h/",
+      "C": "/l/",
+      "D": "/r/"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "Which is a a velar consonant?",
+    "options": {
+      "A": "/ŋ/",
+      "B": "/v/",
+      "C": "/z/",
+      "D": "/b/"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which is a voiced consonant?",
+    "options": {
+      "A": "/h/",
+      "B": "/n/",
+      "C": "/ð/",
+      "D": "/d/"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following is a back vowel?",
+    "options": {
+      "A": "/uː/",
+      "B": "/eə/",
+      "C": "/ɜː/",
+      "D": "/ʊə/"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following is a monophthong vowel?",
+    "options": {
+      "A": "/ʊ/",
+      "B": "/ɜː/",
+      "C": "/æ/",
+      "D": "/eɪ/"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following is a front vowel?",
+    "options": {
+      "A": "/əʊ/",
+      "B": "/ʌ/",
+      "C": "/e/",
+      "D": "/aɪ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which is a a glottal sound?",
+    "options": {
+      "A": "/h/",
+      "B": "/v/",
+      "C": "/θ/",
+      "D": "/ŋ/"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following is a diphthong vowel?",
+    "options": {
+      "A": "/uː/",
+      "B": "/ʊ/",
+      "C": "/aɪ/",
+      "D": "/aʊ/"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "Which is a a fricative?",
+    "options": {
+      "A": "/ŋ/",
+      "B": "/f/",
+      "C": "/m/",
+      "D": "/k/"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "The vowel /eɪ/ is classified as:",
+    "options": {
+      "A": "Near-front",
+      "B": "Central",
+      "C": "Front",
+      "D": "Back"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "Which is a voiceless consonant?",
+    "options": {
+      "A": "/ʃ/",
+      "B": "/g/",
+      "C": "/v/",
+      "D": "/k/"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "The vowel /ɔɪ/ is classified as:",
+    "options": {
+      "A": "Central",
+      "B": "Near-front",
+      "C": "Back",
+      "D": "Front"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "The vowel /uː/ is classified as:",
+    "options": {
+      "A": "Back",
+      "B": "Near-front",
+      "C": "Central",
+      "D": "Front"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "The vowel /əʊ/ is classified as:",
+    "options": {
+      "A": "Near-front",
+      "B": "Central",
+      "C": "Front",
+      "D": "Back"
+    },
+    "answer": "D"
+  },
+  {
+    "question": "The vowel /ə/ is classified as:",
+    "options": {
+      "A": "Central",
+      "B": "Back",
+      "C": "Near-front",
+      "D": "Front"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "The vowel /e/ is classified as:",
+    "options": {
+      "A": "Central",
+      "B": "Front",
+      "C": "Near-front",
+      "D": "Back"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "The vowel /ɒ/ is classified as:",
+    "options": {
+      "A": "Central",
+      "B": "Front",
+      "C": "Back",
+      "D": "Near-front"
+    },
+    "answer": "C"
+  },
+  {
+    "question": "The vowel /ʌ/ is classified as:",
+    "options": {
+      "A": "Central",
+      "B": "Near-front",
+      "C": "Back",
+      "D": "Front"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "The vowel /ɪə/ is classified as:",
+    "options": {
+      "A": "Near-front",
+      "B": "Front",
+      "C": "Central",
+      "D": "Back"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "The vowel /ɔː/ is classified as:",
+    "options": {
+      "A": "Back",
+      "B": "Central",
+      "C": "Front",
+      "D": "Near-front"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "The vowel /eə/ is classified as:",
+    "options": {
+      "A": "Front",
+      "B": "Central",
+      "C": "Near-front",
+      "D": "Back"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "The vowel /ɪ/ is classified as:",
+    "options": {
+      "A": "Front",
+      "B": "Near-front",
+      "C": "Central",
+      "D": "Back"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "The vowel /ɜː/ is classified as:",
+    "options": {
+      "A": "Central",
+      "B": "Near-front",
+      "C": "Front",
+      "D": "Back"
+    },
+    "answer": "A"
+  },
+  {
+    "question": "The vowel /aɪ/ is classified as:",
+    "options": {
+      "A": "Near-front",
+      "B": "Back",
+      "C": "Central",
+      "D": "Front"
+    },
+    "answer": "B"
+  },
+  {
+    "question": "The vowel /aʊ/ is classified as:",
+    "options": {
+      "A": "Back",
+      "B": "Central",
+      "C": "Near-front",
+      "D": "Front"
+    },
+    "answer": "B"
+  }
+]
